@@ -1,0 +1,51 @@
+@charset "utf-8";
+
+* {
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    width: 662.53px;
+    height: 19.8px;
+}
+
+.container1 {
+    display: flex;
+    flex-direction: row;
+}
+
+.foh {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.sociallist {
+    list-style: none;
+    display: flex;
+    size: 13px;
+    gap: 25px;
+    width: 940.09px;
+    height: 94.88px;
+    padding: 30 0 20px;
+}
+
+.playway {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.textbox {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+p {
+    padding-top: 10px;
+}

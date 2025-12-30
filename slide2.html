@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!--  -->
+    <link rel="stylesheet" href="css/slide2.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+    <div style="text-align: center;">
+        <h1>게임 플레이 영상</h1>
+    </div>
+    <div class="banner">
+        <div class="swiper lhh">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide one">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/1gusR1iGar8?si=YnpRXPBI0i_ORAWo"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="swiper-slide one">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/hMnKVDy53e8?si=amdVg93dg9Unr_ZD"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="swiper-slide one">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/2SqviHphY8A?si=vuSFrW4ox6dxtipw"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="swiper-slide one"><iframe width="560" height="315"
+                        src="https://www.youtube.com/embed/RJh1fmSU7E8?si=2mNj4HBxonexkyIO" title="YouTube video player"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="sw-next"></div>
+            <div class="sw-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+
+
+    <script>
+        let swiper1 = new Swiper(".lhh", {
+            navigation: {
+                nextEl: ".sw-next",
+                prevEl: ".sw-prev",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            mousewheel: true,
+            keyboard: true,
+            spaceBetween: 30,
+        });
+        let swiper2 = new Swiper(".lhh", {
+            navigation: {
+                nextEl: ".sw-next",
+                prevEl: ".sw-prev",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            mousewheel: true,
+            keyboard: true,
+            spaceBetween: 30,
+        });
+    </script>
+</body>
+
+</html>

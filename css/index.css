@@ -1,0 +1,531 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'cr';
+    src: url(/font/Clash_Bold.otf);
+    font-family: 'shh';
+    src: url(/font/supercellheadline-heavy.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.supercelllogo {
+    width: 61px;
+    height: 49.39px;
+    margin: 25.5px;
+}
+
+header {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    width: 1600px;
+    height: 100px;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.headerright {
+    width: 292px;
+    padding: 0px 34px 0px 17px;
+    align-items: center;
+}
+
+.hr1 {
+    width: 26px;
+    height: 26px;
+}
+
+.hr2 {
+    height: 33px;
+    width: 33px;
+}
+
+.hr3 {
+    width: 28px;
+    height: 28px;
+}
+
+.hr4 {
+    width: 62px;
+    height: 26px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+}
+
+header .headerleft {
+    display: flex;
+}
+
+header nav>ul {
+    display: flex;
+    width: 1000px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+header nav>ul>li {
+    width: 25%;
+    position: relative;
+}
+
+header nav>ul>li>a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #000;
+    line-height: 40px;
+}
+
+header nav>ul ul {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10;
+    transition: opacity 0.3s ease-out, visibility 0.3s;
+}
+
+header nav>ul>li:hover>ul {
+    opacity: 1;
+    visibility: visible;
+}
+
+header nav>ul ul li a {
+    display: block;
+    background-color: #333;
+    color: white;
+    padding: 0 10px;
+    line-height: 35px;
+    border-top: 1px solid #555;
+}
+
+header nav>ul ul li a:hover {
+    background-color: #555;
+}
+
+.playscreen {
+    width: 451.8px;
+    height: 561.23px;
+}
+
+.bg1 {
+    width: 100%;
+    height: 710.39px;
+    object-fit: cover;
+}
+
+.playscreen {
+    width: 479px;
+    height: 595px;
+}
+
+.t3 {
+    width: 683px;
+    height: 168px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.container2 {
+    width: 1600px;
+    padding-top: 70px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container3 {
+    display: block;
+    margin: auto;
+    margin-left: 325.625px;
+}
+
+.container3 h2 {
+    font-family: 'shh';
+    font-size: 34px;
+    margin-top: 28px;
+    margin-bottom: 21px;
+}
+
+.container4 {
+    width: 683px;
+    display: flex;
+    gap: 15px;
+}
+
+.container4 img {
+    width: 148px;
+    height: 50px;
+    background: none;
+}
+
+.container5 {
+    font-family: 'cr';
+}
+
+.container5 h1 {
+    padding-top: 70px;
+    padding-bottom: 48px;
+    text-align: center;
+    font-family: 'shh';
+}
+
+.container6 {
+    width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+.container6 p {
+    font-size: 14px;
+}
+
+.template {
+    display: block;
+    text-align: center;
+    background-color: white;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.template p {
+    color: #fb4a9d;
+    padding-top: 18px;
+    padding-bottom: 7px;
+    font-size: 14px;
+}
+
+.template a {
+    width: 785px;
+    color: #000;
+    text-align: center;
+    font-size: 22px;
+}
+
+.template img {
+    width: 785px;
+    height: 424.88px;
+}
+
+.newswrap {
+    width: 1600px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.newswrap {
+    width: 1600px;
+    align-items: center;
+}
+
+.crnews {
+    width: 189.16px;
+    height: 44.19px;
+    background-color: #2d85f3;    /* 녹색 */
+    color: white;    /* 글자색 흰색으로 변경 */
+    padding: 15px 26px;    /* 여백 추가 */
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;    /* 마우스 커서 변경 */
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 16px;
+}
+
+.wrap02 {
+    color: white;
+    padding-top: 69px;
+    width: 1905px;
+    height: 614.03px;
+    display: flex;
+    justify-content: center;
+    bottom: 0px;
+    background-image: url(../클래시\ 로얄\ 사이트\ 재료/bg_gamesocial_clashroyale.04a9aa88.webp);
+}
+
+.wrap02 p {
+    margin-bottom: 30px;
+}
+.wrap02 h2 {
+    font-size: 34px;
+}
+.wrap02 h4 {
+    font-size: 13px;
+}
+
+.wrap02image {
+    width: 479px;
+    height: 544px;
+    background: none;
+}
+
+.linklist {
+    height: 30px;
+    display: flex;
+    gap: 10px;
+    background: none;
+}
+.linklist1 {
+    width: 32px;
+    height: 23px;
+}
+.linklist2 {
+    width: 23px;
+    height: 23px;
+}
+.linklist3 {
+    width: 28px;
+    height: 23px;
+}
+
+.textbox02 {
+    width: 585px;
+    margin-left: 305.625px;
+}
+
+.latest {
+    width: 450px;
+    font-size: 18px;
+    padding-bottom: 18px;
+}
+
+h4 {
+    margin-bottom: 17px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    align-items: center;
+    width: 100%;
+    height: 469.42px;
+    padding: 36px 0px 180px;
+}
+
+footer p {
+    width: 662.53px;
+    margin-left: 150px;
+}
+
+footer h3 {
+    width: 1271.84px;
+    font-size: 12px;
+    margin-bottom: 12px;
+    margin-left: 150px;
+}
+
+.container1 {
+    display: flex;
+    flex-direction: row;
+    width: 1600px;
+    padding: 30px 0px 21px 0px;
+    margin: 0px 152.5px;
+}
+
+.container1 a {
+    font-size: 13px;
+}
+
+.foh {
+    list-style: none;
+    display: flex;
+    width: 1905px;
+}
+
+.sociallist {
+    list-style: none;
+    display: flex;
+    gap: 17px;
+    width: 1271px;
+    height: 29px;
+    padding: 30px 0px 20px;
+    margin-left: 150px;
+}
+
+.playway {
+    width: 328px;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-right: 150px;
+    margin-bottom: 10px;
+}
+
+.playwayimg {
+    gap: 11px;
+    height: 50px;
+    display: flex;
+}
+.playwayimg1 {
+    width: 148.48px;
+    height: 50px;
+}
+.playwayimg2 {
+    width: 167.67px;
+    height: 50px;
+}
+
+.fohplay {
+    display: flex;
+    border-bottom: 1px solid white;
+}
+
+.textbox {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+p {
+    padding-top: 10px;
+}
+
+.mySwiper {position: relative;} /* 버튼 바꾸기 */
+.mySwiper {
+    width: 80%;
+    margin-bottom: 300px;
+    margin-top: 110px;
+}
+.mySwiper .btn-next {
+    display: block;
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    position: absolute;
+    top: 40%; right: 2%;
+    z-index: 9;
+    background: none;
+    cursor: pointer;
+}
+.mySwiper .btn-prev {
+    display: block;
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    position: absolute;
+    top: 40%; left: 2%;
+    z-index: 9;
+    background: none;
+    cursor: pointer;
+}
+
+.swiper-wrapper {
+    width: 783px;
+    height: 540px;
+    gap: 30px;
+}
+
+.slidelink img {
+    width: 120px;
+    height: 27px;
+}
+
+.slidelink {
+    color: black;
+    display: flex;
+}
+
+
+.pkwrap {
+    width: 100%;
+    height: 190px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    background-color: #2d85f3;
+    justify-content: space-between;
+    padding: 20px;
+    position: relative;  /* 이미지가 부모 영역을 벗어날 수 있도록 설정 */
+}
+
+.text-container {
+    width: 785px;
+    height: 190px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  /* 버튼과 텍스트를 수평, 수직 중앙 정렬 */
+    padding-left: 30px;
+}
+
+.text-container h2 {
+    width: 567px;
+    height: 42px;
+    color: white;
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.wwus {
+    margin: 0 auto;
+    color: black;
+    width: 176px;
+    padding: 10.5px 21px;
+    border: none;
+    font-size: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.pkimage {
+    max-width: 100%;
+    height: auto;
+    position: absolute;  /* 부모 요소의 경계를 벗어나게 하기 위해 절대 위치 설정 */
+    right: 150px;  /* 이미지를 오른쪽 끝에 배치 */
+    bottom: -1px;  /* 이미지가 부모의 하단에서 30px 만큼 아래로 튀어나가게 설정 */
+    z-index: 1;  /* 이미지가 다른 요소들 위로 올 수 있도록 설정 */
+}
+
+/* 반응형 디자인을 위한 미디어 쿼리 */
+@media (max-width: 768px) {
+    .pkwrap {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-container {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .pkimage {
+        width: 80%;
+        margin: 0 auto;
+        bottom: 0;  /* 작은 화면에서는 이미지가 부모 요소의 하단에 맞춰지도록 설정 */
+    }
+}
+
+.footext {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.footext img {
+    width: 54px;
+    height: 43.73px;
+    margin: 25.5px;
+    margin-right: 150px;
+}
